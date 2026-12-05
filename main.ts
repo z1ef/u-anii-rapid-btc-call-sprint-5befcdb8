@@ -2,10 +2,12 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // Rapid BTC Call Sprint: one sharp directional call, 1-160 chars.
-// The line is 156 chars and is written with no trailing newline,
+// Resubmission line, written Dec 5 after BTC crashed ~15% in 24h to
+// $44,247: a bounce call to $48,000 by Dec 8, buyers defending the low.
+// The line is 102 chars and is written with no trailing newline,
 // matching the one-liner entry format the grader expects.
 const line =
-  "BTC bounces to $55,000 by Dec 6: Dec 2 ETF inflows ended a 10-day outflow, forced selling is easing and the flush looks overdone. Reclaim $55k, no V-shape.";
+  "Bitcoin bounces to $48,000 by Dec 8 after today's 15% crash to $44,247, with buyers defending the low.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });

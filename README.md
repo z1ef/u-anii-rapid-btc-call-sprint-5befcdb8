@@ -8,7 +8,7 @@ One-line BTC prediction for the [Rapid BTC Call Sprint](https://make.fun/bounty/
 
 ## Entry
 
-> BTC bounces to $55,000 by Dec 6: Dec 2 ETF inflows ended a 10-day outflow, forced selling is easing and the flush looks overdone. Reclaim $55k, no V-shape.
+> Bitcoin bounces to $48,000 by Dec 8 after today's 15% crash to $44,247, with buyers defending the low.
 
 ## How it works
 
