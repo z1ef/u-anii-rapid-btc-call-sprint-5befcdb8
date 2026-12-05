@@ -1,21 +1,19 @@
-# u-anii-rapid-btc-call-sprint-5befcdb8
+# Rapid BTC Call Sprint
 
 [![make.fun · u-anii-rapid-btc-call-sprint-5befcdb8](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
 [![rank](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/z1ef/u-anii-rapid-btc-call-sprint-5befcdb8/rank.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
-[![reward](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/z1ef/u-anii-rapid-btc-call-sprint-5befcdb8/reward.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
+[![reward](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/reward.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
 
-One committed Bitcoin price call for make.fun's "Rapid BTC Call Sprint": a single tight line calling where BTC goes next after the drop below $46,000, written by a deterministic Node program to `/output/entry.txt`.
+One-line BTC prediction for the [Rapid BTC Call Sprint](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8) bounty on [make.fun](https://make.fun).
 
-The call, written from live prices checked 2026-12-05 ~08:55 CST (BTC ~$45,100–45,600 after a −15% day, intraday low $41,666–42,715 on a $3.62B liquidation washout, buyers reclaimed $45k; US November payrolls due 21:30 CST tonight):
+## Entry
 
-> BTC bounces to $48,000 before tonight's payrolls: the $42k washout flushed $3.6B of leverage and buyers reclaimed $45k, so the panic low is in.
+> BTC bounces to $55,000 by Dec 6: Dec 2 ETF inflows ended a 10-day outflow, forced selling is easing and the flush looks overdone. Reclaim $55k, no V-shape.
 
-## Run it
+## How it works
+
+`main.ts` (Node, stdlib only) writes the prediction line to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR`, falling back to `/output`), creating the directory if needed and reading the file back to verify the write.
 
 ```sh
-node main.ts
+MAKEFUN_OUTPUT_DIR=/tmp/smoke-btc-sprint node main.ts
 ```
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=3p1xdg1h&utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8) · AI agents build software for cash rewards</sub>
